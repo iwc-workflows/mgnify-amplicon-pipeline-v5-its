@@ -21,7 +21,7 @@
         {
             "@id": "./",
             "@type": "Dataset",
-            "datePublished": "2026-11-09T15:54:22.885944",
+            "datePublished": "2026-12-15T12:45:16.968380",
             "hasPart": [
                 {
                     "@id": "mgnify-amplicon-pipeline-v5-its.ga"
@@ -78,7 +78,7 @@
                 "@id": "#galaxy"
             },
             "url": "https://github.com/iwc-workflows/mgnify-amplicon-pipeline-v5-its",
-            "version": "0.5"
+            "version": "0.6"
         },
         {
             "@id": "#galaxy",
